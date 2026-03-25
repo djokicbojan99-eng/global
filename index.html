@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="sr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GlobalView Digital LLC | Premium Media Production</title>
+    <style>
+        :root {
+            --primary: #007AFF; /* Apple Blue */
+            --bg: #0a0a0a;
+            --text: #ffffff;
+            --gray: #888;
+        }
+
+        body {
+            margin: 0;
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+            background-color: var(--bg);
+            color: var(--text);
+            line-height: 1.6;
+        }
+
+        header {
+            height: 100vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            padding: 0 20px;
+            background: radial-gradient(circle at center, #1a1a1a 0%, #0a0a0a 100%);
+        }
+
+        h1 {
+            font-size: 4rem;
+            margin-bottom: 10px;
+            letter-spacing: -1px;
+        }
+
+        p.subtitle {
+            font-size: 1.5rem;
+            color: var(--gray);
+            max-width: 600px;
+        }
+
+        .cta-button {
+            margin-top: 30px;
+            padding: 15px 40px;
+            background-color: var(--primary);
+            color: white;
+            text-decoration: none;
+            border-radius: 30px;
+            font-weight: bold;
+            transition: 0.3s;
+        }
+
+        .cta-button:hover {
+            transform: scale(1.05);
+            background-color: #0056b3;
+        }
+
+        section {
+            padding: 80px 20px;
+            max-width: 1000px;
+            margin: 0 auto;
+        }
+
+        .services {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 30px;
+        }
+
+        .card {
+            background: #151515;
+            padding: 30px;
+            border-radius: 15px;
+            border: 1px solid #222;
+        }
+
+        .card h3 { color: var(--primary); }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>GlobalView Digital LLC</h1>
+        <p class="subtitle">Vrhunska video produkcija, fotografija i digitalna rešenja iz srca Vojvodine za ceo svet.</p>
+        <a href="#contact" class="cta-button">Započnimo projekat</a>
+    </header>
+
+    <section id="services">
+        <h2 style="text-align: center; font-size: 2.5rem;">Šta radimo</h2>
+        <div class="services">
+            <div class="card">
+                <h3>📸 Fotografija</h3>
+                <p>Profesionalno fotografisanje događaja, portreta i proizvoda u Temerinu i okolini.</p>
+            </div>
+            <div class="card">
+                <h3>🎬 Video Montaža</h3>
+                <p>Napredna obrada u DaVinci Resolve-u, od YouTube videa do komercijalnih reklama.</p>
+            </div>
+            <div class="card">
+                <h3>🌐 Digitalna Rešenja</h3>
+                <p>Upravljanje online servisima i tehnička podrška za vaše digitalno prisustvo.</p>
+            </div>
+        </div>
+    </section>
+
+    <footer style="text-align: center; padding: 40px; color: var(--gray); font-size: 0.9rem;">
+        &copy; 2026 GlobalView Digital LLC. Wyoming, USA | Temerin, Serbia.
+    </footer>
+
+</body>
+</html>
